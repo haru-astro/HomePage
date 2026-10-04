@@ -34,6 +34,7 @@ export default function Page() {
               '@type': 'CollegeOrUniversity',
               name: '東京大学 理学部 天文学科',
             },
+            description: '天文学科の学生として現在天文学を勉強しています。あわせて、中高生を対象とした様々な天文教育・アウトリーチ活動に講師・スタッフとして関わっています。webアプリ開発も行っています。',
             knowsAbout: ['天文学', '銀河', '変光星', '系外惑星'],
             sameAs: [
               'https://github.com/haru-astro',
@@ -69,7 +70,7 @@ export default function Page() {
             </p>
           </div>
           <p className="max-w-2xl text-base leading-8 text-slate-600 dark:text-slate-300">
-            銀河・変光星・系外惑星を対象に天文学の研究をしています。あわせて、中高生を対象とした様々な天文教育・アウトリーチ活動に講師・スタッフとして関わっています。webアプリ開発も行っています。
+            天文学科の学生として現在天文学を勉強しています。あわせて、中高生を対象とした様々な天文教育・アウトリーチ活動に講師・スタッフとして関わっています。webアプリ開発も行っています。
           </p>
           <div className="flex flex-wrap gap-2">
             {keywords.map((k) => (
