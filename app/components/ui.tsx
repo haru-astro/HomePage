@@ -278,7 +278,7 @@ export function EntryItem({
 }) {
   return (
     <li className="flex flex-col gap-1 border-l-2 border-slate-200 pl-4 dark:border-slate-700 sm:flex-row sm:gap-4 sm:border-l-0 sm:pl-0">
-      <span className="shrink-0 text-sm leading-7 tabular-nums text-slate-500 dark:text-slate-400 sm:w-36">
+      <span className="shrink-0 text-sm leading-7 tabular-nums text-slate-500 dark:text-slate-400 sm:w-44">
         {meta}
       </span>
       <span className="min-w-0 flex-1">

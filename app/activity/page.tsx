@@ -12,7 +12,7 @@ import { pageMetadata } from 'app/metadata'
 
 export const metadata = pageMetadata({
   title: 'Activity',
-  description: '早川晴の学歴・研究業績・受賞・研修・アウトリーチ活動のまとめ。',
+  description: '早川晴の学歴・研究業績・受賞・実習・アウトリーチ活動のまとめ。',
   path: '/activity',
 })
 
@@ -67,7 +67,7 @@ export default function ActivityPage() {
         <NavCard
           href="/activity/career"
           title="Career"
-          description="学歴・受賞歴・研修・所属団体。"
+          description="学歴・受賞歴・実習・所属団体。"
         />
         <NavCard
           href="/activity/outreach"

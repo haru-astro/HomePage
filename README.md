@@ -23,7 +23,7 @@
 /                      名前・所属・研究分野と、各ページへの導線
 /activity              活動のハブ（実績サマリと Highlights）
   ├ /activity/research   論文・学会発表
-  ├ /activity/career     学歴・受賞・研修・所属団体
+  ├ /activity/career     学歴・受賞・実習・所属団体
   └ /activity/outreach   アウトリーチ活動の年表
 /projects              制作したソフトウェア
 /blog                  記事一覧
@@ -54,7 +54,7 @@ pnpm dev
 
 | ファイル | 内容 |
 |---|---|
-| [`app/activity/data.ts`](app/activity/data.ts) | 学歴・受賞・研修・論文・発表・アウトリーチ・Highlights |
+| [`app/activity/data.ts`](app/activity/data.ts) | 学歴・受賞・実習・論文・発表・アウトリーチ・Highlights |
 | [`app/projects/data.ts`](app/projects/data.ts) | 制作物（技術スタック、担当範囲、動作を示す GIF のパス） |
 | [`app/components/photos.ts`](app/components/photos.ts) | 各ページの帯写真（撮影地ラベル、切り出し位置） |
 | `app/blog/posts/*.mdx` | ブログ記事 |
