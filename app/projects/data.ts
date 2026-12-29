@@ -68,6 +68,19 @@ export const projects: Project[] = [
     // mediaAlt: 'サイトを操作している様子',
     category: 'web',
   },
+  //{
+  //  title: '星空編集アプリ',
+  //  description:
+  //    '解説を書く',
+  //  stack: ['何の技術を使ったかを書く'],
+  //  period: '2026 -',
+    // public/ に録画した GIF を置いて、そのパスをここに書く
+    // media: '/projects/homepage.gif',
+    // mediaAlt: 'サイトを操作している様子',
+  //  category: 'app',
+  //},
+
+
   // ここに成果物を追加してください。例:
   // {
   //   title: 'TTV 解析スクリプト',
