@@ -50,7 +50,7 @@ export const projects: Project[] = [
     title: 'シフト提出アプリ',
     description:
       '飲食店におけるスタッフがシフトを提出し、集計・シフト作成を行うための Web アプリ。',
-    role: '開発初期からの参加ではなく、途中から加わって追加機能の実装とバグ修正を担当。',
+    // role: '開発初期からの参加ではなく、途中から加わって追加機能の実装とバグ修正を担当。',
     stack: ['Next.js', 'TypeScript', 'AWS Lambda', 'Python', 'MySQL', 'Amazon SQS'],
     period: '2026 -',
     // media: '/projects/shift.gif',

@@ -6,7 +6,7 @@ import { pageMetadata } from 'app/metadata'
 
 export const metadata = pageMetadata({
   title: 'Career',
-  description: '早川晴の学歴・受賞歴・研修・所属団体。',
+  description: '早川晴の学歴・受賞歴・実習・所属団体。',
   path: '/activity/career',
 })
 
@@ -15,7 +15,7 @@ export default function CareerPage() {
     <section className="space-y-8">
       <PageHeader
         title="Career"
-        lead="学歴と、これまでの受賞・研修、所属している団体をまとめています。"
+        lead="学歴と、これまでの受賞・実習、所属している団体をまとめています。"
         image="/china_greatwall.webp"
         location={photoBySrc('/china_greatwall.webp')?.location || undefined}
         position={photoBySrc('/china_greatwall.webp')?.position}

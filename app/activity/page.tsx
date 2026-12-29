@@ -30,7 +30,7 @@ export default function ActivityPage() {
       />
 
       <Card className="p-6 sm:p-8">
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3">
           <Stat
             value={highlights.papers.total}
             note={`うち筆頭 ${highlights.papers.first}`}
@@ -41,8 +41,6 @@ export default function ActivityPage() {
             note={`うち筆頭 ${highlights.talks.first}`}
             label="学会・研究会発表"
           />
-          <Stat value={highlights.awards} label="受賞・大会出場" />
-          <Stat value={`${highlights.outreach}+`} label="アウトリーチ" />
         </div>
       </Card>
 

@@ -99,6 +99,7 @@ export const education: Education[] = [
 /** 所属している団体 */
 export const memberships: string[] = [
   '一般社団法人日本天文学オリンピック委員会',
+  '公益社団法人日本天文学会',
 ]
 
 export const awards: Award[] = [
@@ -112,6 +113,7 @@ export const awards: Award[] = [
 ]
 
 export const trainings: Training[] = [
+  { date: '2026 Sep.~2026 Dec.', title: '学部の実習にて、野辺山宇宙電波観測所と東京大学木曽観測所を訪問' },
   { date: '2025 Feb.', title: '国立天文台「春の学校」' },
   {
     date: '2024 Oct.~2025 Mar.',
@@ -124,6 +126,15 @@ export const trainings: Training[] = [
 ]
 
 export const papers: Paper[] = [
+  {
+    role: 'co',
+    authors: 'Ishida, Hayakawa(2nd), and Fujii',
+    year: 2026,
+    journal: 'OEJV, 279, 1',
+    title:
+      'Optical spectroscopic monitoring of 3 Be stars for which no evidence of a secondary has been found: ψ Per, 25 Ori, and 31 Peg',
+    url: 'https://scixplorer.org/abs/2026OEJV..279....1I/abstract',
+  },
   {
     role: 'co',
     authors: 'Ishida, Hayakawa(2nd), and 3 other co-authors',
@@ -182,7 +193,7 @@ export const talks: Talk[] = [
     kind: 'oral',
     authors: '石田, 早川(2nd), 藤井',
     year: 2026,
-    meeting: '日本天文学会2026年秋季大会',
+    meeting: '日本天文学会2026年秋季年会',
     id: '恒星 N13a',
     place: '岡山理科大学',
     date: '2026年9月8-10日',
@@ -204,7 +215,7 @@ export const talks: Talk[] = [
     kind: 'poster',
     authors: '石田, 早川(2nd) and 3 co-authors',
     year: 2025,
-    meeting: '日本天文学会2025年春季大会',
+    meeting: '日本天文学会2025年春季年会',
     id: '恒星 N35b',
     place: '水戸市民会館',
     date: '2025年3月17-20日',
@@ -313,7 +324,7 @@ export const outreachEvents: OutreachEvent[] = [
 
 /** 高校生以前の活動（年表になじまない記述） */
 export const earlyOutreach: string[] = [
-  '高校にて, 天文部に所属. 高2時に部長を務める. 観測や研究活動に加え, 天文教室や星を見る会等の活動も行う.',
+  '横浜サイエンスフロンティア高校にて, 天文部に所属。高2時に部長を務める。観測や研究活動に加え, 天文教室や星を見る会等の活動も行う。',
   '瀬谷サイエンスクラブ スタッフ',
 ]
 
