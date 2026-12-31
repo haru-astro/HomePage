@@ -61,7 +61,7 @@ export default function ProjectsPage() {
       )}
 
       <div className="space-y-4">
-        <SectionTitle count={projects.length}>Works</SectionTitle>
+        <SectionTitle count={projects.length || undefined}>Works</SectionTitle>
 
         {projects.length === 0 ? (
           <Card className="p-8 text-center text-sm text-slate-500 dark:text-slate-400">

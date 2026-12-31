@@ -26,6 +26,8 @@ export type Project = {
   mediaAlt?: string
   /** 研究向けか、Web/ツールかの区分 */
   category: 'web' | 'research' | 'tool'
+  /** true の間はページに出さない。全件が hidden なら「準備中です。」と表示される */
+  hidden?: boolean
 }
 
 export const categoryLabel: Record<Project['category'], string> = {
@@ -34,7 +36,7 @@ export const categoryLabel: Record<Project['category'], string> = {
   tool: 'Tool',
 }
 
-export const projects: Project[] = [
+const allProjects: Project[] = [
   {
     title: '作問カンバン',
     description:
@@ -45,6 +47,7 @@ export const projects: Project[] = [
     // media: '/projects/kanban.gif',
     // mediaAlt: 'カードを作成してレビューに回す様子',
     category: 'web',
+    hidden: true,
   },
   {
     title: 'シフト提出アプリ',
@@ -56,6 +59,7 @@ export const projects: Project[] = [
     // media: '/projects/shift.gif',
     // mediaAlt: 'シフトを提出する様子',
     category: 'web',
+    hidden: true,
   },
   {
     title: 'Personal Homepage',
@@ -67,6 +71,7 @@ export const projects: Project[] = [
     // media: '/projects/homepage.gif',
     // mediaAlt: 'サイトを操作している様子',
     category: 'web',
+    hidden: true,
   },
   //{
   //  title: '星空編集アプリ',
@@ -92,6 +97,9 @@ export const projects: Project[] = [
   //   category: 'research',
   // },
 ]
+
+/** ページに表示する成果物 */
+export const projects = allProjects.filter((p) => !p.hidden)
 
 /** 成果物で使った技術を重複なく集めたもの */
 export function usedStack(): string[] {
