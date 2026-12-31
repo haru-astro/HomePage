@@ -48,6 +48,15 @@ function RoundedImage(props) {
   return <Image alt={props.alt} className="rounded-lg" {...props} />
 }
 
+/** 記事中の注意書き。MDX では <Note>本文</Note> と書く */
+function Note({ children }) {
+  return (
+    <div className="my-6 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-7 text-slate-700 dark:border-amber-800/50 dark:bg-amber-950/30 dark:text-slate-200">
+      {children}
+    </div>
+  )
+}
+
 function Code({ children, ...props }) {
   let codeHTML = highlight(children)
   return <code dangerouslySetInnerHTML={{ __html: codeHTML }} {...props} />
@@ -97,6 +106,7 @@ let components = {
   a: CustomLink,
   code: Code,
   Table,
+  Note,
 }
 
 export function CustomMDX(props) {
